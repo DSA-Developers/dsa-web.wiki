@@ -1,1 +1,2 @@
 <h1>This is the wiki for the DSA Website</h1>
+*[Getting Started]
